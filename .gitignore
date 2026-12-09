@@ -1,0 +1,21 @@
+# Java build artifacts
+java/out/
+*.class
+*.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Python environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS / Editor
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
